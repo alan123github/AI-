@@ -127,6 +127,30 @@ function isValidUrl(string) {
 // 模拟工具数据（实际项目中会从API获取）
 const toolsData = [
     {
+        id: "dipody",
+        name: "Dipody - AI大模型网关",
+        logo: "https://www.dipody.cn/logo.png",
+        slogan: "一站式接入50+主流大模型API",
+        description: "Dipody是AI大模型API网关，一站式接入ChatGPT、Claude、Gemini、DeepSeek等50+主流大模型。国内直连无需翻墙，统一计费省成本，兼容OpenAI接口格式，5分钟快速集成。注册即送免费额度。",
+        url: "https://www.dipody.cn/",
+        categories: ["API平台", "开发工具", "大模型服务"],
+        tags: ["免费", "热门", "API", "中文"],
+        pricing: "免费增值",
+        features: [
+            "一个API Key调用所有主流大模型",
+            "国内直连，低延迟访问",
+            "统一计费，批量折扣最高省50%",
+            "兼容OpenAI接口格式",
+            "5分钟快速集成",
+            "99.9% SLA可用性保障"
+        ],
+        platforms: ["Web", "API"],
+        languages: ["中文", "英文"],
+        screenshots: [
+            "https://www.dipody.cn/logo.png"
+        ]
+    },
+    {
         id: 'chatgpt',
         name: 'ChatGPT',
         logo: 'https://via.placeholder.com/80',
